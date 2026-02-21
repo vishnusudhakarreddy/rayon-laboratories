@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="description" content="Rayon Laboratories - Professional Laboratory Services">
+    <meta name="keywords" content="laboratory, testing, analysis, rayon">
+    <meta name="author" content="Rayon Laboratories">
+    <meta property="og:title" content="Rayon Laboratories">
+    <meta property="og:description" content="Professional Laboratory Testing & Analysis Services">
+    <meta property="og:type" content="website">
+    <title>Rayon Laboratories - Professional Lab Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>Rayon Laboratories</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#partners">Partners</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image Slider -->
+    <section id="home" class="hero">
+        <!-- Image Slider -->
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide fade">
+                    <img src="images/lab-1.jpg" alt="Laboratory Equipment">
+                </div>
+                <div class="slide fade">
+                    <img src="images/lab-2.jpg" alt="Laboratory Team">
+                </div>
+                <div class="slide fade">
+                    <img src="images/lab-3.jpg" alt="Laboratory Team">
+                </div>
+                <div class="slide fade">
+                    <img src="images/lab-4.jpg" alt="Laboratory Team">
+                </div>
+            </div>
+            
+            <!-- Slider Navigation -->
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+            
+            <!-- Slider Dots -->
+            <div class="dots-container">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+
+        <!-- Hero Content Overlay -->
+        <!-- <div class="hero-content">
+            <h2>Welcome to Rayon Laboratories</h2>
+            <p>Excellence in Laboratory Testing & Analysis</p>
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div> -->
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Rayon Laboratories</h2>
+                <p>Leading Provider of Laboratory Services</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Rayon Laboratories is dedicated to providing accurate, reliable, and professional laboratory testing services. With state-of-the-art equipment and a team of experienced professionals, we ensure the highest quality analysis for all your testing needs.</p>
+                    <p>Our commitment to excellence, precision, and customer satisfaction has made us a trusted partner for businesses and individuals seeking dependable laboratory services.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-microscope"></i>
+                        <h3>Advanced Equipment</h3>
+                        <p>State-of-the-art laboratory equipment</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-users"></i>
+                        <h3>Expert Team</h3>
+                        <p>Experienced laboratory professionals</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Quality Assurance</h3>
+                        <p>Certified and accredited testing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Categories of Our Products</h2>
+                <p></p>
+            </div>
+            <div class="products-categories">
+                <!-- Category 1: Research Solutions -->
+                <div class="product-category">
+                    <!-- <div class="category-number">1.</div> -->
+                    <h3><span class="bold">LABORATORY CHEMICALS, REAGENTS, SOLVENTS & SECONDARY REFERENCE STANDARDS</span></h3>
+                    <ul>
+                        <li>Reagents and Solvents for HPLC, LC-MS, ULTRA ULC-MS, NMR (Tetrahydrofuran, MTBE, Acetonitrile, Methanol, Water, n-Hexane, KF, etc.)</li>
+                        <li>HPLC Buffers and Ion Pairing Reagents (TRIS, SDS, Ammonium Phosphate, Ammonium Acetate, Potassium Phosphate, Sulphonic Acid Sodium Salts, TBAH)</li>
+                        <li>GC and GCHS Solvents (DMSO, DMF, DMA, DCM, Methanol)</li>
+                        <li>High-Purity Acids for Elemental Analysis (Nitric Acid, Hydrochloric Acid)</li>
+                        <li>LR, AR, ACS Reagents, Salts and Solvents</li>
+                        <li>Labware Cleaning Solution</li>
+                    </ul>
+                </div>
+
+                <!-- Category 2: Chromatography Consumables & Accessories -->
+                <div class="product-category">
+                    <!-- <div class="category-number">2.</div> -->
+                    <h3><span class="bold">CHROMATOGRAPHY CONSUMABLES & ACCESSORIES</span></h3>
+                    <ul>
+                        <li>Wide range for different make HPLC and GC Instruments</li>
+                        <li>Clear and Amber Vials; flat & round bottom</li>
+                        <li>Bonded and Non-Bonded septa; with and without slit</li>
+                        <li>Screw Caps, Snap top and Crimp Caps</li>
+                        <li>GC headspace, EPA and Certified TOC Vials</li>
+                        <li>PEEK Fingertight Fittings and Column Connectors</li>
+                        <li>PEEK & SS Tubing</li>
+                        <li>Tubing Cutter, Union, Tees and Crosses</li>
+                        <li>Mobile phase safety caps</li>
+                        <li>D2 Lamp for all AA/UV Sectrophotometers</li>
+                        <li>Dissolution Accessories (Basket, Capsule Sinkers, Dissolution Vessels, Paddles, Sampling Cannulas & Cannula Filters & Tubings)</li>
+                    </ul>
+                </div>
+
+                <!-- Category 3: Chromatography Columns -->
+                <div class="product-category">
+                    <!-- <div class="category-number">3.</div> -->
+                    <h3><span class="bold">CHROMATOGRAPHY COLUMNS</span></h3>
+                    <ul>
+                        <li>Wide range for different make HPLC and GC Instruments</li>
+                    </ul>
+                    <div class="subcategory">
+                        <h4>Range includes</h4>
+                        <ul>
+                            <li>Regular stationary phases</li>
+                            <li>Novel stationary phases</li>
+                            <li>Wide variety of particle size, pore size, and dimensions for every application needs</li>
+                        </ul>
+                    </div>
+                    <!-- Category 4: Equipment and Instruments -->
+                    <h3><span class="bold">EQUIPMENT AND INSTRUMENTS</span></h3>
+                    <ul>
+                        <li>Balances</li>
+                        <li>Centrifuges</li>
+                        <li>Microscopes</li>
+                        <li>Spectro photo meters</li>
+                        <li>Electrodes</li>
+                        <li>Shakers/Vortex Mixers</li>
+                        <li>Hotplates& Stirrers</li>
+                        <li>Water Systems</li>
+                        <li>Baths</li>
+                    </ul>
+                </div>
+
+                <!-- Category 5: Liquid Handling Solutions -->
+                <div class="product-category">
+                    <div class="category-number">5.</div>
+                    <h3><span class="bold">Liquid Handling Solutions</span></h3>
+                    <ul>
+                        <li>PHP Pipettes – single-channel, multi-channel, variable volume, fixed volume</li>
+                        <li>Tips and Racks</li>
+                        <li>Centrifuge Tubes – 15 ml & 50 ml</li>
+                        <li>Microcentrifuge tube – 0.5 ml, 1.5 ml, 2 ml</li>
+                        <li>PCR Plasticware – plates, tubes, strips & membranes</li>
+                        <li>Bottle Top Dispenser – with & without recirculation (2.5 ml to 100 ml)</li>
+                        <li>Robotic Tip</li>
+                    </ul>
+                </div>
+
+                <!-- Category 6: Glassware -->
+                <div class="product-category">
+                    <div class="category-number">6.</div>
+                    <h3><span class="bold">Glassware</span></h3>
+                    <ul>
+                        <li>Glass Bottles – All Range</li>
+                        <li>Volumetric Flasks – As per ISO/USP</li>
+                        <li>Pipettes – Volumetric/Measuring</li>
+                        <li>Measuring Cylinder – Glass A and B</li>
+                        <li>Burettes</li>
+                        <li>Other Glassware – Beakers, Flasks, Test Tube, many more</li>
+                    </ul>
+                </div>
+
+                <!-- Category 7: Equipment and Instruments -->
+                <div class="product-category">
+                    <div class="category-number">7.</div>
+                    <h3><span class="bold">Plasticware</span></h3>
+                    <ul>
+                        <li>Reagent Bottle (PP, HDPE and LDPE)</li>
+                        <li>Narrow, Wide mouth Bottles and Amber Bottles</li>
+                        <li>Weighing Boats and Dishes (Aluminum, PS, paper)</li>
+                        <li>Scoop and Spatulas (sterile/non-sterile)</li>
+                        <li>Racks and Boxes</li>
+                    </ul>
+                </div>
+
+                <!-- Category 8: Labsafety -->
+                <div class="product-category">
+                    <div class="category-number">8.</div>
+                    <h3><span class="bold">Labsafety</span></h3>
+                    <ul>
+                        <li>Gloves</li>
+                        <li>Nitrile and Latex</li>
+                        <li>Goggles</li>
+                        <li>Anti-scratch and Antifog</li>
+                        <li>HPLC Safety Caps</li>
+                        <li>Coverall</li>
+                        <li>Solvent waste management system</li>
+                        <li>Silicon Mat</li>
+                        <li>Glass waste bin</li>
+                        <li>Safety Bottle Carrier</li>
+                    </ul>
+                </div>
+
+                <!-- Category 9: Equipment and Instruments -->
+                <div class="product-category">
+                    <div class="category-number">9.</div>
+                    <h3><span class="bold">EQUIPMENT AND INSTRUMENTS</span></h3>
+                    <ul>
+                        <li>Balances</li>
+                        <li>Centrifuges</li>
+                        <li>Microscopes</li>
+                        <li>Spectro photo meters</li>
+                        <li>Electrodes</li>
+                        <li>Shakers/Vortex Mixers</li>
+                        <li>Hotplates& Stirrers</li>
+                        <li>Water Systems</li>
+                        <li>Baths</li>
+                    </ul>
+                </div>
+
+                <!-- Category 10: Equipment and Instruments -->
+                <div class="product-category">
+                    <div class="category-number">10.</div>
+                    <h3><span class="bold">EQUIPMENT AND INSTRUMENTS</span></h3>
+                    <ul>
+                        <li>Balances</li>
+                        <li>Centrifuges</li>
+                        <li>Microscopes</li>
+                        <li>Spectro photo meters</li>
+                        <li>Electrodes</li>
+                        <li>Shakers/Vortex Mixers</li>
+                        <li>Hotplates& Stirrers</li>
+                        <li>Water Systems</li>
+                        <li>Baths</li>
+                    </ul>
+                </div>
+
+                <!-- Category 11: Equipment and Instruments -->
+                <div class="product-category">
+                    <div class="category-number">11.</div>
+                    <h3><span class="bold">EQUIPMENT AND INSTRUMENTS</span></h3>
+                    <ul>
+                        <li>Balances</li>
+                        <li>Centrifuges</li>
+                        <li>Microscopes</li>
+                        <li>Spectro photo meters</li>
+                        <li>Electrodes</li>
+                        <li>Shakers/Vortex Mixers</li>
+                        <li>Hotplates& Stirrers</li>
+                        <li>Water Systems</li>
+                        <li>Baths</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Partners</h2>
+                <p>Trusted by Industry Leaders</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <img src="images/partners/avantor.jpg" alt="Avantor">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/rankem.jpg" alt="RANKEM">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/jtbaker.jpg" alt="J.T.Baker">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/vwr-bdh-chemicals.png" alt="VWR">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/himedia.png" alt="HiMedia">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/thermofisher.png" alt="ThermoFisher Scientific">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/borosil.png" alt="BOROSIL">
+                </div>
+                <div class="partner-card">
+                    <img src="images/partners/cyberlab.png" alt="CyberLab">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <p>Trusted by Industry Leaders</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Rayon Laboratories provided exceptional service and accurate results. Their professionalism and attention to detail are unmatched."</p>
+                    <p class="testimonial-author">- Suresh, Rankem</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Outstanding laboratory services. We've been using their testing services for over 2 years with consistent excellence."</p>
+                    <p class="testimonial-author">- Ram Kumar Reddy, Borosil</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Quick turnaround time, detailed reports, and knowledgeable staff. Highly recommend Rayon Laboratories!"</p>
+                    <p class="testimonial-author">- Soma Sekhar, Thermo Fisher</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get In Touch With Our Team</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Plot No :5-5-35/123, Room No-1, First floor, Prasanthi Nagar, IDA Kukatpally, Hyderabad – 500072</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 9989400572, +91 9392278994</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@rayonlaboratories.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About</h3>
+                    <p>Rayon Laboratories is committed to providing exceptional laboratory testing services with unmatched quality and professionalism.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Rayon Laboratories. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Contact Buttons -->
+    <div class="fixed-contact-buttons">
+        <a href="https://api.whatsapp.com/send/?phone=919989400572&text&type=phone_number&app_absent=0" class="contact-btn whatsapp-btn" target="_blank" title="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919989400572" class="contact-btn phone-btn" title="Call us">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

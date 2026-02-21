@@ -1,0 +1,109 @@
+# IMPORTANT: Image Placement Instructions
+
+## 📁 Where to Put Your Images
+
+Place your uploaded images in this exact location:
+
+```
+d:\Works\RayonLaboratories\rayonlab\images\
+    ├── laboratory-equipment.jpg   ← Your first image
+    └── laboratory-team.jpg        ← Your second image
+```
+
+## 🖼️ Image Files You Provided
+
+You uploaded these images:
+1. **laboratory-equipment.jpg** - Equipment and supplies photos
+2. **laboratory-team.jpg** - Team members in lab coats
+
+## ✅ What You Need to Do
+
+### **Option 1: Recommended (Automatic)**
+If you have image files ready:
+1. Save your images as:
+   - `laboratory-equipment.jpg`
+   - `laboratory-team.jpg`
+2. Place them in: `images/` folder
+3. Refresh your browser
+
+### **Option 2: Manual Setup**
+Create the images folder manually:
+1. Right-click in VS Code explorer
+2. Select "New Folder"
+3. Name it "images"
+4. Place your JPG files inside
+
+## 🎨 Slider Features Now Active
+
+Your slider includes:
+
+✅ **Auto-Play** - Changes images every 5 seconds  
+✅ **Previous/Next Arrows** - Navigate manually  
+✅ **Dot Indicators** - Click dots to jump to image  
+✅ **Smooth Fade Animation** - Professional transitions  
+✅ **Fully Responsive** - Works on all devices  
+✅ **Mobile Optimized** - Touch-friendly controls  
+
+## 📱 How It Works
+
+1. **Desktop View**: Hero section 650px tall with large navigation controls
+2. **Tablet View**: Hero section 500px tall, medium controls
+3. **Mobile View**: Hero section 300px tall, touch-optimized controls
+
+Navigation arrows scale automatically for each device!
+
+## 🔍 Current Setup
+
+The slider is **fully configured** and waiting for your images:
+
+- ✅ HTML structure: Ready
+- ✅ CSS styling: Ready
+- ✅ JavaScript: Ready
+- ✅ Responsiveness: Ready
+- ⏳ Images: **AWAITING YOUR IMAGES**
+
+## 📝 File Paths in Code
+
+These are the exact file paths the website looks for:
+
+```html
+<img src="images/laboratory-equipment.jpg" alt="Laboratory Equipment">
+<img src="images/laboratory-team.jpg" alt="Laboratory Team">
+```
+
+The filenames are **case-sensitive** on servers, so use exact names!
+
+## 🎯 Next Steps
+
+1. Prepare your images (JPG format, ~1920x600px recommended)
+2. Name them exactly:
+   - `laboratory-equipment.jpg`
+   - `laboratory-team.jpg`
+3. Place in `images/` folder
+4. Refresh browser (Ctrl+F5 to clear cache)
+5. Test slider on desktop and mobile
+
+## ✨ Example Image Sizes
+
+| Device | Recommended Size |
+|--------|-----------------|
+| Desktop | 1920 × 600px |
+| Tablet | 1280 × 600px |
+| Mobile | 1080 × 600px |
+
+All will be cropped to fit with `object-fit: cover`
+
+## 🚀 When Ready
+
+Once images are placed in the `images/` folder:
+- The slider will display automatically
+- Auto-play starts when page loads
+- Users can navigate with arrows or dots
+- Works perfectly on all devices
+
+---
+
+**Status**: Slider Framework Complete ✅  
+**Awaiting**: Your Images ⏳
+
+See `SLIDER_GUIDE.md` for more detailed customization options.
